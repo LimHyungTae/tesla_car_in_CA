@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T10:49:12Z",
+  "updated_at": "2026-12-08T22:06:55Z",
   "runs": [
     {
       "observed_at": "2026-08-31T07:39:00Z",
@@ -2387,6 +2387,15 @@
       "error_code": "http_403",
       "http_status": 403,
       "next_due_at": "2026-12-08T16:49:12Z",
+      "inventory_count_preserved": 8
+    },
+    {
+      "observed_at": "2026-12-08T22:06:55Z",
+      "status": "source_error",
+      "error": "Tesla inventory request failed after 1 attempt(s): HTTP Error 403: Forbidden",
+      "error_code": "http_403",
+      "http_status": 403,
+      "next_due_at": "2026-12-09T04:06:55Z",
       "inventory_count_preserved": 8
     }
   ],
