@@ -11,14 +11,14 @@
   "failure_kind": "http_403",
   "failure_http_status": 403,
   "last_successful_crawl": "2026-09-02T07:08:00Z",
-  "last_attempted_crawl": "2026-12-18T15:17:02Z",
+  "last_attempted_crawl": "2026-12-18T23:14:08Z",
   "stale": true,
   "current_candidates": 8,
   "last_known_candidates": 8,
   "last_internal_status": "source_error",
-  "last_run_at": "2026-12-18T15:17:02Z",
-  "next_due_at": "2026-12-18T21:17:02Z",
-  "consecutive_failures": 281,
+  "last_run_at": "2026-12-18T23:14:08Z",
+  "next_due_at": "2026-12-19T05:14:08Z",
+  "consecutive_failures": 282,
   "last_event_count": 12,
   "last_alert_count": 6
 }
